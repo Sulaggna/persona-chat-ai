@@ -1,0 +1,7 @@
+{
+  "name": "Persona Chat AI",
+  "description": "A futuristic AI chatbot that can respond in different personas like a wise Rishi, an empathetic woman, a strict Computer Science teacher, or a trendy Gen Z boy. Features voice input for a hands-free experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
